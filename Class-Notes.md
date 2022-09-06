@@ -21,3 +21,15 @@ By:
 * Ping is the most directly used ICMP command
 
 * The destination port is a lot more important than the source port
+
+## ICMP Message Type and Codes
+
+* Ping sends:
+>* ICMP Type 8, Code 0: Echo Request
+* Responses
+>* Type 0 Code 0: Echo Reply means Host is reachable
+>* Type 3: various failure messages
+* No Response
+>* No network connectivity to target
+>>* or
+>* Router or target device dropped/ignored Echo Request
