@@ -9,4 +9,4 @@ By:
 * Finding open ports on those live hosts
 1. TCP/UDP hos port scans
 * Gathering additional information IPS/IDS and Firewalls
-*> Examining results and output from the scan tools
+>* Examining results and output from the scan tools
