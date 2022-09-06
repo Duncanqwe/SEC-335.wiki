@@ -33,3 +33,13 @@ By:
 >* No network connectivity to target
 >>* or
 >* Router or target device dropped/ignored Echo Request
+
+## Ping Sweep
+
+* Scanning method using ICMP to look for live hosts across entire networks
+* Pros
+>* Simple and can be an effective first pass to enumerate live hosts
+* Cons
+>* Noisy and can be obvious to system defenders
+>* Many Network Security Devices block ICMP
+>* Not all systems respond to an echo request
