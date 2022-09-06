@@ -43,3 +43,43 @@ By:
 >* Noisy and can be obvious to system defenders
 >* Many Network Security Devices block ICMP
 >* Not all systems respond to an echo request
+
+## So how do you find live hosts if ICMP is blocked?:
+
+* Attempt to connect to systems using TCP or UDP and see if they respond
+
+* Pros:
+>* Can be more reliable and may be less noisy if you target specific well known TCP/UDP ports
+
+* Cons:
+>* Can be slow, especially if you are testing a lot of TCP/UDP ports
+
+* NMAP is the most widely used tool 
+
+## NMAP
+
+* Nmap is the “King of Scanners” according to “Hacking with Kali”
+
+* Nmap can possibly determine 
+>* The computers that are active on the target network, 
+>* Listening ports
+>* What service is running on those ports (e.g. HTTP not on port 80)
+>* Operating system (meh)
+>* User credentials
+
+## NMAP Default Scans
+
+* Nmap does discovery with
+>* an ICMP echo request, 
+>* a TCP SYN packet to port 443, 
+>* a TCP ACK packet to port 80, 
+>* and an ICMP timestamp request. 
+* Then performs a 1,000 port scan
+>* NMAP has an option to do host discovery without a full port scan
+>>* -sn  will only send pings and a few tcp packets to try and determine if a host is available
+* -sS Syn Scan
+* -T3 Normal timing
+* Standard output (to monitor)
+* Simple port mapping to a list of services
+>>* nmap-services
+
