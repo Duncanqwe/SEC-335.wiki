@@ -15,9 +15,9 @@ By:
 ## Finding Live Hosts: ICMP and Ping
 
 *ICMP – Internet Control Messaging Protocol
->*Layer 4 Protocol – carried over IP at layer 3
->*Health and maintenance protocol
->*Not intended to carry user data – just system messages
+>* Layer 4 Protocol – carried over IP at layer 3
+>* Health and maintenance protocol
+>* Not intended to carry user data – just system messages
 *Ping is the most directly used ICMP command
 
 *The destination port is a lot more important than the source port
