@@ -20,4 +20,4 @@ By:
 >* Not intended to carry user data – just system messages
 * Ping is the most directly used ICMP command
 
-*The destination port is a lot more important than the source port
+* The destination port is a lot more important than the source port
