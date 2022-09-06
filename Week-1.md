@@ -20,3 +20,13 @@ Source: https://learning-oreilly-com.cobalt.champlain.edu/library/view/kali-linu
 * Business phone numbers (for social engineering)
 * Employee public information (for social engineering)
 * A company presence on social media (e.g., LinkedIn)
+
+### Common things tools to assist you
+* Google Queries
+* Google Exploit Database http://www.exploit-db.com/google-hacking-database
+* Information Gathering with Kali Linux
+* Whois Database on linux
+* TheHarvester from github
+* DMitry or deepmagic information gathering tool
+* Maltego
+* Transform Hub 
