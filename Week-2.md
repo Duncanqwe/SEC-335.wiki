@@ -14,3 +14,5 @@ How to ping a range of IPs with Ping and export them to a text file: `for i in {
 * It is always good to combine cut and AWK
 * It is very hard to figure out how to cut a specific character
 * If you are cutting twice and you need to use -f, the positions reset after your first cut
+
+I have a lot to learn with Bash but I think that it is a lot of fun to use a fairly easy to pick up. It is something that I definitely struggled with but definitely have a lot of potential with.
