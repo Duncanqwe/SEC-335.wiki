@@ -13,3 +13,5 @@ Cewl syntax for scrapping websites: `cewl -w samwise.txt -d 1 -m 5 http://10.0.5
 Use `dirb (http://site)` to find any hidden directories
 
 > make sure to look at all results
+
+How to [https://www.putorius.net/brute-force-attacks-hydra-rsmangler.html](brute force) with hydra
