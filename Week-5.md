@@ -5,6 +5,8 @@ How to make a custom wordlist with [https://null-byte.wonderhowto.com/how-to/hac
 
 Cewl syntax for scrapping websites: `cewl -w samwise.txt -d 1 -m 5 http://10.0.5.21/bios/samwise/`
 > -w is to write to a specific file
+
 > -d is how many pages deep into the website you need to go
+
 > -m is the minimum amount of characters in the word
 
