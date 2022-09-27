@@ -10,3 +10,6 @@ Cewl syntax for scrapping websites: `cewl -w samwise.txt -d 1 -m 5 http://10.0.5
 
 > -m is the minimum amount of characters in the word
 
+Use 'dirb (http://site)' to find any hidden directories
+
+> make sure to look at all results
