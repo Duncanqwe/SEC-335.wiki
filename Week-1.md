@@ -22,6 +22,8 @@ Source: https://learning-oreilly-com.cobalt.champlain.edu/library/view/kali-linu
 * A company presence on social media (e.g., LinkedIn)
 
 ### Common things tools to assist you
+* Metagoofil
+* Exiftool
 * Google Queries
 * Google Exploit Database http://www.exploit-db.com/google-hacking-database
 * Information Gathering with Kali Linux
