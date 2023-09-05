@@ -5,7 +5,7 @@ How to ping a range of IPs with NMAP and export them to a text file: `sudo nmap 
 * Had to change sweep.txt to /tmp/sweep.txt and then it would accept the output
 * Always make sure to run these commands in sudo or as root
 
-How to ping a range of IPs with FPing and export them to a text file: sudo fping -q -a -s -g 10.0.5.0/26 >> sweep2.txt
+How to ping a range of IPs with FPing and export them to a text file: `sudo fping -q -a -s -g 10.0.5.0/26 >> sweep2.txt`
 
 * In fping you need >> to get a output file
 
