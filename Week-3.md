@@ -12,3 +12,6 @@
 * Only scan for a single TCP port across 10.0.5.0/24
 * Only report "open" ports
 * `sudo nmap -Pn --open 10.0.5.0/24 -p 53 -oG  dns-servers2.txt; grep -oP '(?<=Host: )\S+' dns-servers2.txt | sort -u`
+
+* For a reverse lookup with nmap use
+* `sudo nmap -sL --dns-servers 10.0.5.22 10.0.5.0/24 | awk '/Nmap scan report for/{if($6 != "") print $5, $6}'`
