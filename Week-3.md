@@ -15,4 +15,4 @@
 * For a reverse lookup with nmap use
 * `sudo nmap -sL --dns-servers 10.0.5.22 10.0.5.0/24 | awk '/Nmap scan report for/{if($6 != "") print $5, $6}'`
 * Zone Transfer
-* `grep -E '([A-Za-z0-9.-]+)[[:space:]]+([0-9]+\.[0-9]+\.[0-9]+\.[0-9]+)' zt.txt | awk {'print $1"\t\t\t"$5'} | grep -v ";"`
+* `cat zt.txt | grep -E '([A-Za-z0-9.-]+)[[:space:]]+([0-9]+\.[0-9]+\.[0-9]+\.[0-9]+)' | awk {'print $1"\t\t\t"$5'} | grep -v ";`
