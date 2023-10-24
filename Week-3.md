@@ -16,6 +16,7 @@
 * `sudo nmap -sL --dns-servers 10.0.5.22 10.0.5.0/24 | awk '/Nmap scan report for/{if($6 != "") print $5, $6}'`
 * Zone Transfer
 * `cat zt.txt | grep -E '([A-Za-z0-9.-]+)[[:space:]]+([0-9]+\.[0-9]+\.[0-9]+\.[0-9]+)' | awk {'print $1"\t\t\t"$5'} | grep -v ";`
+* [Regex Tester](https://regex101.com/)
 
 ## Assignment 3.2 - DNS uses TCP and UDP
 * NMAP scan of port 53 TCP/UDP
