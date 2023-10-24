@@ -23,3 +23,4 @@
 * `sudo nmap -sT -sU -p 53 10.0.5.22`
 * Repeat TCP packets with NSLookup
 * `nslookup -vc 10.0.5.21 10.0.5.22`
+* When doing a zone transfer with wireshark make sure to use dig
