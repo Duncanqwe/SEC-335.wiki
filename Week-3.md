@@ -20,3 +20,5 @@
 ## Assignment 3.2 - DNS uses TCP and UDP
 * NMAP scan of port 53 TCP/UDP
 * `sudo nmap -sT -sU -p 53 10.0.5.22`
+* Repeat TCP packets with NSLookup
+* `nslookup -vc 10.0.5.21 10.0.5.22`
