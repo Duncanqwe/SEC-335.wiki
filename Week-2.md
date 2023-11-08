@@ -20,3 +20,11 @@ I have a lot to learn with Bash but I think that it is a lot of fun to use a fai
 
 ## Port Scanning 1
 
+## Port Scanning 2
+* How to nmap scan on a specific port: `sudo nmap 10.0.17.103 -p 3389`
+* How to install remmina for Kali RDP: `sudo apt install remmina`
+* Version detection on a specific port: `sudo nmap 10.0.17.103 -p 3389 -sV`
+* Detailed target scan: `sudo nmap 10.0.17.23 -p 3389 -A`
+* To scan a port range: `sudo nmap 10.0.17.23 -p T:1-6000`
+* Version detection on port range: `sudo nmap 10.0.17.23 -p T:1-6000 -sV`
+* Detailed scan on port range: `sudo nmap 10.0.17.23 -p T:1-6000 -A`
