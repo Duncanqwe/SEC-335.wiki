@@ -22,3 +22,20 @@ How to [https://www.putorius.net/brute-force-attacks-hydra-rsmangler.html](brute
 * Reboot your kali box and hit spacebar to open the boot menu
 * press e on kali GNU/Linux
 ![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/618e43ff-3f33-4f3c-9002-19bef1a53179)
+
+* Add `single init=/bin/bash` to the end of the linux line. This sets the linux box into single user mode in bash
+![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/efff6d94-9a86-4796-8dee-795b3fd93b94)
+
+### Set root password
+* Press `control + x`
+
+![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/bad7d565-87b7-4c56-9cf7-c74bbeecbf65)
+
+
+* Remount root
+> * `mount -rw -o remount /`
+> * `passwd`
+
+![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/f007d2d4-ae2e-4d98-ad4d-30cc3be7d845)
+
+* Reboot and you should be able to login as root
