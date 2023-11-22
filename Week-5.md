@@ -42,6 +42,9 @@ How to [https://www.putorius.net/brute-force-attacks-hydra-rsmangler.html](brute
 
 ## Password Guessing
 
+Deliverable 1. Provide a screenshot that shows the lookup and reported hostname.
+![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/247946c1-8cf7-4281-b380-b02a83402f9a)
+
 ### Cewl
 
 * How to use cewl
@@ -82,3 +85,22 @@ rsmangler --file samwise.wordlist.txt -m 9 -x 12 -p -s -a -i -l -u -e --output s
 Deliverable 2. Using what you have during the reconnaissance modules, run a scan to determine any listening tcp services to include the service versions. Provide a screenshot of both your command and results.
 
 ![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/500d1c6b-6b85-4133-8a18-7bc38bfb850e)
+
+Deliverable 3.  Let's see if we can get a little more information on your website such as hidden directories.  Research the dirb command and run it against the webserver. Turn off recursion. Provide a screenshot of anything secret you've found.
+
+![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/5068d480-1f8c-414c-8232-073d30984ff9)
+
+`dirb http://10.0.5.21 -r`
+
+Deliverable 4.  Provide a screenshot that displays a prompt when attempting to access a protected directory.
+💡 Kali has multiple tools to script password guessing logins. Medusa, ncrack and hydra are all options. Take a few minutes to assess all three tools and pick one.  Feel free to try another tool, though hydra should work for this lab (tested and verified).
+
+![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/0231168d-0f58-46b1-90a3-02c98e76fa5a)
+
+Deliverable 5.  For at least 3 shire staff, bypass authentication on the protected directory using the tool of your choice.  Provide screenshot(s) showing the tool execution and the guessed password. (Make sure you validate all of these work)
+
+![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/2f3c4faf-c0e7-4ec9-b04d-ddea078b7b46)
+![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/b179210d-0077-4290-aa5c-02884bff8c30)
+![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/08effd28-906b-4283-9a34-2169c553558f)
+![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/a4a52c86-bdee-437b-961d-b01b539e2441)
+
