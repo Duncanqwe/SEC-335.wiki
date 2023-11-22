@@ -53,13 +53,15 @@ How to [https://www.putorius.net/brute-force-attacks-hydra-rsmangler.html](brute
 * Generating a wordlist with cewl
 ![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/3c8dbefc-0693-4b87-9035-3c01218db5b7)
 
-
 ``` 
-cewl http://10.0.5.21/bios/frodo -d 1 | grep '[A-Z]' > frodo.small.txt
-cewl http://10.0.5.21/bios/pippin -d 1 | grep '[A-Z]' > pippin.small.txt
-cewl http://10.0.5.21/bios/bilbo -d 1 | grep '[A-Z]' > bilbo.small.txt
-cewl http://10.0.5.21/bios/samwise -d 1 | grep '[A-Z]' > samwise.small.txt 
+cewl http://10.0.5.21/bios/frodo -d 1 | grep '[A-Z]' > frodo.wordlist.txt
+cewl http://10.0.5.21/bios/pippin -d 1 | grep '[A-Z]' > pippin.wordlist.txt
+cewl http://10.0.5.21/bios/bilbo -d 1 | grep '[A-Z]' > bilbo.wordlist.txt
+cewl http://10.0.5.21/bios/samwise -d 1 | grep '[A-Z]' > samwise.wordlist.txt 
 ```
+
+* Manually double check password lists
+![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/f6d09d5f-0898-4d37-9ee1-24088b001d3c)
 
 
 ### RSMangler
@@ -68,4 +70,15 @@ cewl http://10.0.5.21/bios/samwise -d 1 | grep '[A-Z]' > samwise.small.txt
 * Template: `rsmangler --file (input_file) -m (min_length) -x (max_length) -p- -s -a -i -l -u -e --output (output_file)`
 * Example: `rsmangler --file pippin.wordlist.txt -m 6 -x 15 -p -s -a -i -l -u -e --output pippin.rsmangled.txt`
 
+```
+rsmangler --file pippin.wordlist.txt -m 9 -x 12 -p -s -a -i -l -u -e --output pippin.rsmangled.txt
+rsmangler --file bilbo.wordlist.txt -m 9 -x 12 -p -s -a -i -l -u -e --output bilbo.rsmangled.txt
+rsmangler --file frodo.wordlist.txt -m 9 -x 12 -p -s -a -i -l -u -e --output frodo.rsmangled.txt
+rsmangler --file samwise.wordlist.txt -m 9 -x 12 -p -s -a -i -l -u -e --output samwise.rsmangled.txt
+```
 
+![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/5c391822-71e5-495e-a346-854d0ffa66bc)
+
+Deliverable 2. Using what you have during the reconnaissance modules, run a scan to determine any listening tcp services to include the service versions. Provide a screenshot of both your command and results.
+
+![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/500d1c6b-6b85-4133-8a18-7bc38bfb850e)
