@@ -15,3 +15,10 @@ Use `dirb (http://site)` to find any hidden directories
 > make sure to look at all results
 
 How to [https://www.putorius.net/brute-force-attacks-hydra-rsmangler.html](brute force) with hydra
+
+
+Breaking into kali:
+
+* Reboot your kali box and hit spacebar to open the boot menu
+* press e on kali GNU/Linux
+![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/618e43ff-3f33-4f3c-9002-19bef1a53179)
