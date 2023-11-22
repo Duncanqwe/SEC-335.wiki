@@ -39,3 +39,24 @@ How to [https://www.putorius.net/brute-force-attacks-hydra-rsmangler.html](brute
 ![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/f007d2d4-ae2e-4d98-ad4d-30cc3be7d845)
 
 * Reboot and you should be able to login as root
+
+## Password Guessing
+
+### Cewl
+
+* How to use cewl
+* Template: `cewl http://(ip)/(location) -d <depth #> | grep (regex) > (file)`
+* Example: `cewl http://10.0.5.21/bios/bilbo -d 1 | grep '[A-Z]' > bilbo.wordlist.txt`
+* Flags:
+> * -d (#) | depth
+
+* Generating a wordlist with cewl
+![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/3c8dbefc-0693-4b87-9035-3c01218db5b7)
+
+### RSMangler
+
+* How to use RSMangler
+* Template: `rsmangler --file (input_file) -m (min_length) -x (max_length) -p- -s -a -i -l -u -e --output *output_file*`
+* Example: `rsmangler --file samwise.wordlist.txt -x 12 -m 9  -p- -s -a -i -l -u -e --output pippin.rsmangled.txt`
+
+
