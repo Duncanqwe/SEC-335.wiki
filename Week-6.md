@@ -41,6 +41,8 @@ Use JtR to crack the hashes
 
 [Source 1](https://www.cyberciti.biz/faq/unix-linux-password-cracking-john-the-ripper/)
 
+![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/a0ae3aef-a607-46a2-bddb-0cfb52b6e8ef)
+
 Reverse Engineer Galadriel passwd with python 1 liner
 ```
 python3 -c "from passlib.hash import sha512_crypt
