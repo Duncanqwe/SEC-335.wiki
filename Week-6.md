@@ -31,11 +31,27 @@ galadriel:$6$rounds=1000$poPWvLT/CfA/sxS/$lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUp
 > * [Source 2](https://auth0.com/blog/adding-salt-to-hashing-a-better-way-to-store-passwords/)
 > * [Source 3](https://www.tokenex.com/blog/ab-hashing-vs-salting-how-do-these-functions-work/)
 
+## Unshadow & Jack the Ripper
+
 Use unshadow to make a useable file for john the ripper (JtR)
 * `unshadow etc_passwd.txt etc_shadow.txt > unshadow->John.txt`
 
 Use JtR to crack the hashes
 * `john --wordlist=/usr/share/wordlists/rockyou.txt unshadow->John.txt`
+
+[Source 1](https://www.cyberciti.biz/faq/unix-linux-password-cracking-john-the-ripper/)
+
+Reverse Engineer Galadriel passwd with python 1 liner
+```
+python3 -c "from passlib.hash import sha512_crypt
+print(sha512_crypt.hash('BoRomir2000Z',rounds=1000,salt='poPWvLT/CfA/sxS/'))"
+```
+![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/79888451-79b2-40ce-be30-636614022681)
+
+Use hashcat to crack galadriel
+* `hashcat -m 1800 -a 0 -o galadriel_cracked.txt galadriel_unshadow.txt /usr/share/wordlists/rockyou.txt`
+[Hashcat Wiki](https://hashcat.net/wiki/doku.php?id=hashcat)
+
 
 |  Username | Password | Service | Lab |
 | ------------- | ------------- | ------------- | ------------- |
