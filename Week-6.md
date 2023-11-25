@@ -1,1 +1,56 @@
-Hello
+Download seclists
+* `sudo apt install seclists`
+
+On the peregrin.took account from 5.1, dump the last three entries of /etc/passwd
+* `tail -n 3 /etc/passwd`
+
+Do the same but for /etc/shadow
+* `tail -n 3 /etc/shadow`
+
+## Salt Hashing
+
+* Format: username:password:last_change:min_age:max_age:warn:inactive:expire:reserved
+* $id$salt$hashed
+* id: Indicates the hashing algorithm used
+* salt: A random string used to alter the hash to stop dictionary attacks
+* hashed: The actual hashed password.
+
+![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/949b118d-60c2-4922-a2cb-bf6ff4dfe84d)
+galadriel:$6$rounds=1000$poPWvLT/CfA/sxS/$lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fYu5Y6qlWwbmqekbL3g1vtPmlQ/:19143:0:99999:7:::
+
+* Username: galadriel
+* Password Field: $6$rounds=1000$poPWvLT/CfA/sxS/$lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fYu5Y6qlWwbmqekbL3g1vtPmlQ/
+* $6$: indicates that the hashing algorithm used is SHA-512
+* rounds=1000: specifies the number of hashing rounds and how hash calculation is slower
+* poPWvLT/CfA/sxS/: is the salt used in the hashing process.
+* 19143: days since January 1, 1970, the last time the password was changed
+* 0: minimum number of days between password changes
+* 99999: The maximum number of days the password is valid
+* 7: The number of days before the password expires
+> * [Source 1](https://doubleoctopus.com/security-wiki/encryption-and-cryptography/salted-secure-hash-algorithm/)
+> * [Source 2](https://auth0.com/blog/adding-salt-to-hashing-a-better-way-to-store-passwords/)
+> * [Source 3](https://www.tokenex.com/blog/ab-hashing-vs-salting-how-do-these-functions-work/)
+
+Use unshadow to make a useable file for john the ripper (JtR)
+* unshadow etc_passwd.txt etc_shadow.txt > unshadow->John.txt
+
+Use JtR to crack the hashes
+* john --wordlist=/usr/share/wordlists/rockyou.txt unshadow->John.txt
+
+<html>
+<body>
+<!--StartFragment-->
+gandalf.grey | gandalfrockyou | SSH
+-- | -- | --
+peregrin.took | 28Peregrin | SSH
+bilbo.baggins | Frodo2013 | SSH
+samwise.gamgee | Mallorn79 | SSH
+boromir | BoRomir2000Z | SSH
+galadriel | galadrielarwen111 | SSH
+samwise | RosieRosie | HTTP
+bilbo | Rivendell107 | HTTP
+pippin | adminPippin | HTTP
+
+<!--EndFragment-->
+</body>
+</html>
