@@ -32,10 +32,10 @@ galadriel:$6$rounds=1000$poPWvLT/CfA/sxS/$lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUp
 > * [Source 3](https://www.tokenex.com/blog/ab-hashing-vs-salting-how-do-these-functions-work/)
 
 Use unshadow to make a useable file for john the ripper (JtR)
-* unshadow etc_passwd.txt etc_shadow.txt > unshadow->John.txt
+* `unshadow etc_passwd.txt etc_shadow.txt > unshadow->John.txt`
 
 Use JtR to crack the hashes
-* john --wordlist=/usr/share/wordlists/rockyou.txt unshadow->John.txt
+* `john --wordlist=/usr/share/wordlists/rockyou.txt unshadow->John.txt`
 
 |  Username | Password | Service | Lab |
 | ------------- | ------------- | ------------- | ------------- |
