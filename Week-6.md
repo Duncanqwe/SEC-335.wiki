@@ -9,24 +9,24 @@ Do the same but for /etc/shadow
 
 ## Salt Hashing
 
-* Format: username:password:last_change:min_age:max_age:warn:inactive:expire:reserved
-* $id$salt$hashed
-* id: Indicates the hashing algorithm used
-* salt: A random string used to alter the hash to stop dictionary attacks
-* hashed: The actual hashed password.
+* Format: `username:password:last_change:min_age:max_age:warn:inactive:expire:reserved`
+* `$id$salt$hashed`
+* `id`: Indicates the hashing algorithm used
+* `salt`: A random string used to alter the hash to stop dictionary attacks
+* `hashed`: The actual hashed password.
 
 ![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/949b118d-60c2-4922-a2cb-bf6ff4dfe84d)
-galadriel:$6$rounds=1000$poPWvLT/CfA/sxS/$lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fYu5Y6qlWwbmqekbL3g1vtPmlQ/:19143:0:99999:7:::
+`galadriel:$6$rounds=1000$poPWvLT/CfA/sxS/$lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fYu5Y6qlWwbmqekbL3g1vtPmlQ/:19143:0:99999:7:::`
 
-* Username: galadriel
-* Password Field: $6$rounds=1000$poPWvLT/CfA/sxS/$lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fYu5Y6qlWwbmqekbL3g1vtPmlQ/
-* $6$: indicates that the hashing algorithm used is SHA-512
-* rounds=1000: specifies the number of hashing rounds and how hash calculation is slower
-* poPWvLT/CfA/sxS/: is the salt used in the hashing process.
-* 19143: days since January 1, 1970, the last time the password was changed
-* 0: minimum number of days between password changes
-* 99999: The maximum number of days the password is valid
-* 7: The number of days before the password expires
+* Username: `galadriel`
+* Password Field: `$6$rounds=1000$poPWvLT/CfA/sxS/$lHbu1oMqRV2aM18fkFPbJw25U2.POqhonSmaUpbzPIPVKl2IxS86Qq8q9v3fYu5Y6qlWwbmqekbL3g1vtPmlQ/`
+* `$6$`: indicates that the hashing algorithm used is SHA-512
+* `rounds=1000`: specifies the number of hashing rounds and how hash calculation is slower
+* `poPWvLT/CfA/sxS/`: is the salt used in the hashing process.
+* `19143`: days since January 1, 1970, the last time the password was changed
+* `0`: minimum number of days between password changes
+* `99999`: The maximum number of days the password is valid
+* `7`: The number of days before the password expires
 > * [Source 1](https://doubleoctopus.com/security-wiki/encryption-and-cryptography/salted-secure-hash-algorithm/)
 > * [Source 2](https://auth0.com/blog/adding-salt-to-hashing-a-better-way-to-store-passwords/)
 > * [Source 3](https://www.tokenex.com/blog/ab-hashing-vs-salting-how-do-these-functions-work/)
@@ -53,6 +53,7 @@ print(sha512_crypt.hash('BoRomir2000Z',rounds=1000,salt='poPWvLT/CfA/sxS/'))"
 Use hashcat to crack galadriel
 * `hashcat -m 1800 -a 0 -o galadriel_cracked.txt galadriel_unshadow.txt /usr/share/wordlists/rockyou.txt`
 [Hashcat Wiki](https://hashcat.net/wiki/doku.php?id=hashcat)
+![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/4e8610b6-f0c5-4b0f-93be-71c85e9af4ae)
 
 
 |  Username | Password | Service | Lab |
