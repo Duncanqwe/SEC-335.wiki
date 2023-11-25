@@ -37,20 +37,15 @@ Use unshadow to make a useable file for john the ripper (JtR)
 Use JtR to crack the hashes
 * john --wordlist=/usr/share/wordlists/rockyou.txt unshadow->John.txt
 
-<html>
-<body>
-<!--StartFragment-->
-gandalf.grey | gandalfrockyou | SSH
--- | -- | --
-peregrin.took | 28Peregrin | SSH
-bilbo.baggins | Frodo2013 | SSH
-samwise.gamgee | Mallorn79 | SSH
-boromir | BoRomir2000Z | SSH
-galadriel | galadrielarwen111 | SSH
-samwise | RosieRosie | HTTP
-bilbo | Rivendell107 | HTTP
-pippin | adminPippin | HTTP
+|  Username | Password | Service | Lab |
+| ------------- | ------------- | ------------- | ------- |
+| gandalf.grey | gandalfrockyou | SSH
+| peregrin.took | 28Peregrin | SSH
+| bilbo.baggins | Frodo2013 | SSH
+| samwise.gamgee | Mallorn79 | SSH
+| boromir | BoRomir2000Z | SSH
+| galadriel | galadrielarwen111 | SSH
+| samwise | RosieRosie | HTTP
+| bilbo | Rivendell107 | HTTP
+| pippin | adminPippin | HTTP
 
-<!--EndFragment-->
-</body>
-</html>
