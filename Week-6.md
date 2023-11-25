@@ -40,14 +40,14 @@ Use JtR to crack the hashes
 |  Username | Password | Service | Lab |
 | ------------- | ------------- | ------------- | ------------- |
 | peregrin.took | 28Peregrin | SSH | 5.1 |
+| pippin | adminPippin | HTTP | 5.1 |
 | bilbo.baggins | Frodo2013 | SSH | 5.1 |
+| bilbo | Rivendell107 | HTTP | 5.1 |
 | samwise.gamgee | Mallorn79 | SSH | 5.1 |
+| samwise | RosieRosie | HTTP | 5.1 |
 | frodo.baggins | Strider2020 | SSH | 5.1 |
+| frodo | 1Brandywine | HTTP | 5.1 |
 | gandalf.grey | gandalfrockyou | SSH | 6.1 |
 | boromir | BoRomir2000Z | SSH | 6.1 |
 | galadriel | galadrielarwen111 | SSH | 6.1 |
-| samwise | RosieRosie | HTTP | 5.1 |
-| bilbo | Rivendell107 | HTTP | 5.1 |
-| frodo | 1Brandywine | HTTP | 5.1 |
-| pippin | adminPippin | HTTP | 5.1 |
 
