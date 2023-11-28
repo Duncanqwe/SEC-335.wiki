@@ -20,6 +20,7 @@ Exploiting FTP
 Steps:
 
 1. FTP to the scanned IP using the anonymous user 
-   1. `ftp anonymous@10.0.5.25`
+   1. Format: it works just like SSH `ftp <user>@<IP>`
+   1. What I used`ftp anonymous@10.0.5.25`
 2. Choose a directory to move into `cd upload`
 3. 
