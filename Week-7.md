@@ -42,7 +42,7 @@ Steps:
 
 ## Sensitive data on mediawiki
 
-Results:
+SQL Results:
 ```
 ## Database settings
 $wgDBtype = "mysql";
@@ -81,4 +81,37 @@ Use `grep` to search for keywords like wgDBpassword
 - database_password
 ```
 
+## Finding/Cracking username and password stored on MariaDB
+
+### Finding the username and password
+
+1. Access MySQL: `/bin/mysql -u root -p`
+2. Access the mediawiki database `use mediawiki`
+   1. if you do not know what data you are looking for use `show databases`
+3. To find the username and password use this command `SELECT user_name,user_password FROM user ORDER BY user_name DESC`
+
+* Command Breakdown
+
+1. SELECT Command
+   1.Usage: Essential SQL command for data extraction from databases.
+   2.Syntax: SELECT column1, column2, ... FROM table_name;
+   3.Example: SELECT user_name, user_password FROM user;
+      1.This fetches user_name and user_password from the user table.
+
+2. FROM Clause
+   1.Purpose: Specifies the source table.
+   2.Syntax: Used within a SELECT query.
+   3.Example: FROM user in our query points to the user table. 
+       1.This indicates the extraction of data from the user table.
+
+3. ORDER BY Clause
+   1.Functionality: Sorts the result set of a SQL query.
+   2.Syntax: ORDER BY column [ASC|DESC];
+   3.Example: ORDER BY user_name DESC; in the query.
+      1.Sorts usernames in descending alphabetical order (Z to A).
+      2.ASC for ascending (default), DESC for descending.
+
+
+[Source 1](https://www.sqltutorial.org/sql-subquery/#:~:text=SQL%20Subquery%20Summary%3A%20in%20this,location%20with%20the%20id%201700) [Source 2](https://www.sqlservertutorial.net/sql-server-basics/sql-server-subquery/#:~:text=Summary%3A%20in%20this%20tutorial%2C%20you,Let%E2%80%99s%20see%20the%20following%20example) [Source 3](https://www.sqltutorial.net/subquery.html)
+![image](https://github.com/Duncanqwe/SEC-335/assets/70866959/6c48f7df-34b2-4b84-af73-ab04b6836289)
 
