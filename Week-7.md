@@ -64,19 +64,19 @@ Use `grep` to search for keywords like wgDBpassword
 
 ```
 ## Common Configuration Files
-config.php
-db.php
-settings.php
-wp-config.php (for WordPress)
-LocalSettings.php (for MediaWiki)
-.env files (used in many modern applications)
+- config.php
+- db.php
+- settings.php
+- wp-config.php (for WordPress)
+- LocalSettings.php (for MediaWiki)
+- .env files (used in many modern applications)
 
 ## Common Keywords
-DB_PASS
-DB_PASSWORD
-MYSQL_PASSWORD
-sql_pass
-database_password
+- DB_PASS
+- DB_PASSWORD
+- MYSQL_PASSWORD
+- sql_pass
+- database_password
 ```
 
 
